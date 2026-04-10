@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Blue Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <div class="header" style="padding-bottom: 20px">
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <a href="index.html"
+              ><img src="fashion store.png" alt="Blue Store Logo" width="120"
+            /></a>
+          </div>
+
+          <nav>
+            <ul id="menuitems">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="account.html">Account</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-icons">
+            <div class="search-box">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+              />
+              <ion-icon name="search-outline"></ion-icon>
+            </div>
+
+            <a href="cart.html" class="icon-btn cart-icon">
+              <ion-icon name="cart-outline"></ion-icon>
+              <span class="cart-count">0</span>
+            </a>
+
+            <div class="menu-icon" onclick="toggleMenu()">
+              <ion-icon name="menu-outline"></ion-icon>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="small-container">
+      <h2 class="title">All Products</h2>
+      <div class="row">
+        <div class="col-4 product-card">
+          <img src="heels.jpeg" alt="Speaker" />
+          <h4>Women’s High Heel Shoes (Party Heels)</h4>
+          <p>$99.99</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+
+        <div class="col-4 product-card">
+          <img src="hand bag.jpeg" alt="Keyboard" />
+          <h4>Designer Handbag (Leather Sling Bag)</h4>
+          <p>$50.00</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+
+        <div class="col-4 product-card">
+          <img src="lip oil.jpeg" alt="Headset" />
+          <h4>Liquid Lipstick & Gloss Set</h4>
+          <p>$19.99</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+
+        <div class="col-4 product-card">
+          <img src="lipstick.jpeg" alt="Monitor" />
+          <h4>Liquid Lipstick</h4>
+          <p>$999.99</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+
+        <div class="col-4 product-card">
+          <img src="eye liner.png" alt="Mouse Pad" />
+          <h4>Liquid Eyeliner</h4>
+          <p>$25.00</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+
+        <div class="col-4 product-card">
+          <img src="mascara.jpeg" alt="Earbuds" />
+          <h4>Mascara (Eyelash Enhancer)</h4>
+          <p>$79.99</p>
+          <a href="product-details.html" class="btn">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <p class="copyright">© 2026 Blue Store. All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

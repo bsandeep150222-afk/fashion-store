@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Store | Gaming Shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <img src="fashion store.png" alt="" width="120" />
+          </div>
+
+          <nav>
+            <ul id="menuitems">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="category.html">Category</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="account.html">Account</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-icons">
+            <div class="search-box">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+              />
+              <ion-icon name="search-outline"></ion-icon>
+            </div>
+
+            <a href="#" class="icon-btn">
+              <ion-icon name="heart-outline"></ion-icon>
+            </a>
+
+            <a href="cart.html" class="icon-btn cart-icon">
+              <ion-icon name="cart-outline"></ion-icon>
+              <span class="cart-count">0</span>
+            </a>
+
+            <a href="account.html" class="icon-btn">
+              <ion-icon name="person-outline"></ion-icon>
+            </a>
+
+            <div class="menu-icon" onclick="toggleMenu()">
+              <ion-icon name="menu-outline"></ion-icon>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO -->
+        <div class="row">
+          <div class="col-2">
+            <h1>
+              Give your fashion <br />
+              a new style
+            </h1>
+            <p>
+              Success isn't always about greatness. It's about consistency.
+              Consistent <br />
+              hard work gains success. Greatness will come.
+            </p>
+            <a href="products.html" class="btn">Explore Now &#8594;</a>
+          </div>
+          <div class="col-2">
+            <img src="download.jpeg" alt="Gaming setup banner" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="categories">
+      <div class="small-container">
+        <h2 class="title">Shop by Category</h2>
+        <div class="row">
+          <div class="col-3">
+            <img src="lipstick.jpeg" alt="Gaming PC" />
+            <h3>Iipstick</h3>
+          </div>
+          <div class="col-3">
+            <img src="eye liner.png" alt="Gaming Wheel" />
+            <h3>Eye liner</h3>
+          </div>
+          <div class="col-3">
+            <img src="compact podwer.jpeg" alt="Gaming Accessories" />
+            <h3>Compact podwer</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED PRODUCTS -->
+    <div class="small-container">
+      <h2 class="title">Featured Products</h2>
+      <div class="row">
+        <div class="col-4 product-card">
+          <div class="product-badge">Best Seller</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="lip oil.jpeg" alt="Speaker" />
+          <h4>Liquid Lipstick & Gloss Set</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p class="stock in-stock">In Stock</p>
+          <p>$99.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="2.1 Multimedia Speaker System"
+            data-price="99.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge sale">Sale</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="perfume.jpeg" alt="Keyboard" />
+          <h4>Perfume Bottle (Luxury Fragrance)</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p class="stock in-stock">In Stock</p>
+          <p>$50.00</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="Mechanical RGB Gaming Keyboard"
+            data-price="50.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge">Hot</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="comb.jpeg" alt="Headset" />
+          <h4>Wooden Hair Comb</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star-half"></ion-icon>
+          </div>
+          <p class="stock low-stock">Only 3 left!</p>
+          <p>$19.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="Gaming Headset with Microphone"
+            data-price="19.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge">Premium</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="suncream.jpeg" alt="Monitor" />
+          <h4>Sunscreen Lotion (SPF 50)</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p class="stock in-stock">In Stock</p>
+          <p>$999.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="Samsung Odyssey Neo G9 Curved Gaming Monitor"
+            data-price="999.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEW ARRIVALS -->
+    <div class="small-container">
+      <h2 class="title">New Arrivals</h2>
+      <div class="row">
+        <div class="col-4 product-card">
+          <div class="product-badge">New</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="eye liner.png" alt="eye liner" />
+          <h4>Liquid Eyeliner</h4>
+          <p class="stock in-stock">In Stock</p>
+          <p>$25.00</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="RGB Gaming Mouse Pad"
+            data-price="25.00"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge">New</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="hand bag.jpeg" alt="Earbuds" />
+          <h4>Designer Handbag (Leather Sling Bag)</h4>
+          <p class="stock in-stock">In Stock</p>
+          <p>$79.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="Wireless Gaming Earbuds"
+            data-price="79.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge sale">Sale</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="heels.jpeg" alt="Bluetooth Speaker" />
+          <h4>Women’s High Heel Shoes (Party Heels)</h4>
+          <p class="stock in-stock">In Stock</p>
+          <p>$49.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="Portable Bluetooth Speaker"
+            data-price="49.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="col-4 product-card">
+          <div class="product-badge">New</div>
+          <button class="wishlist-btn">♡</button>
+          <img src="mascara.jpeg" alt="4K Gaming Display" />
+          <h4>4K Mascara (Eyelash Enhancer)</h4>
+          <p class="stock in-stock">In Stock</p>
+          <p>$799.99</p>
+          <button
+            class="small-btn add-to-cart"
+            data-name="4K Ultra Gaming Display"
+            data-price="799.99"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- OFFER -->
+    <div class="offer">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-2">
+            <img
+              src="edition lipstick.jpeg"
+              alt="lipstick Limited Edition"
+              class="offer-img"
+            />
+          </div>
+          <div class="col-2">
+            <p>Exclusively rare in the world — only available in Blue Store</p>
+            <h1>Gaming Chair Limited Edition</h1>
+            <small>
+              Limited-edition lipsticks bring a sense of exclusivity and
+              excitement to beauty lovers. These special releases are often
+              created for a short time, featuring unique shades, premium
+              packaging, or collaborations that make them stand out from regular
+              collections. Because they are available only in limited
+              quantities, they feel more special and desirable, encouraging
+              customers to grab them before they sell out. This exclusivity not
+              only boosts demand but also adds a touch of luxury and
+              individuality to a person’s makeup collection.
+            </small>
+            <br />
+            <small
+              >Beyond their rarity, limited lipsticks often reflect current
+              trends, seasons, or creative themes, making them a great way to
+              experiment with new looks. Whether it’s bold festive colors, soft
+              everyday tones, or artistic designs, these products allow users to
+              express their personality in a unique way. Owning a limited
+              lipstick can feel like having a collector’s item, blending both
+              beauty and creativity into a single product.</small
+            >
+            <br /><br />
+            <p id="countdown"></p>
+            <button
+              class="small-btn add-to-cart"
+              data-name="Gaming Chair Limited Edition"
+              data-price="499.00"
+            >
+              Add to Cart
+            </button>
+            <p class="offer-price">$499</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="services">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-3">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Quick and safe shipping worldwide.</p>
+          </div>
+          <div class="col-3">
+            <h3>🔒 Secure Payment</h3>
+            <p>100% safe and encrypted checkout.</p>
+          </div>
+          <div class="col-3">
+            <h3>🎧 24/7 Support</h3>
+            <p>We are here whenever you need help.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="testimonial">
+      <div class="small-container">
+        <h2 class="title">Customer Reviews</h2>
+        <div class="row">
+          <div class="col-3 review-card">
+            <p>
+              "Amazing products and very fast delivery. Highly recommended!"
+            </p>
+            <h3>- Ahmed</h3>
+          </div>
+          <div class="col-3 review-card">
+            <p>
+              "The gaming accessories are high quality and worth the price."
+            </p>
+            <h3>- Sara</h3>
+          </div>
+          <div class="col-3 review-card">
+            <p>"Best gaming website design and shopping experience!"</p>
+            <h3>- Ali</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="newsletter">
+      <div class="small-container newsletter-box">
+        <h2>Subscribe to our Newsletter</h2>
+        <p>
+          Get the latest deals, offers, and new arrivals directly in your inbox.
+        </p>
+        <form>
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col-1">
+            <h3>Download Our App</h3>
+            <p>Download app for Android and iOS mobile phones.</p>
+          </div>
+
+          <div class="footer-col-2">
+            <img src="fashion store.png" alt="Blue Store Logo" />
+            <p>
+              Our purpose is to make gaming stylish, powerful, and affordable.
+            </p>
+          </div>
+
+          <div class="footer-col-3">
+            <h3>Useful Links</h3>
+            <ul>
+              <li><a href="#">Coupons</a></li>
+              <li><a href="#">Blog Post</a></li>
+              <li><a href="#">Return Policy</a></li>
+              <li><a href="#">Join Affiliate</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col-4">
+            <h3>Follow Us</h3>
+            <ul>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="copyright">© 2026 Blue Store. All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop">↑</button>
+
+    <!-- Ion Icons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
